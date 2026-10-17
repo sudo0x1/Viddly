@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">فيدلي</string>
+    <string name="home">الرئيسية</string>
+    <string name="about_us">من نحن</string>
+    <string name="documents">الوثائق</string>
+    <string name="try_again_please">حاول مرة أخرى من فضلك.</string>
+    <string name="connect_to_the_internet">الاتصال بالإنترنت</string>
+    <string name="ur_not_connected_to_internet">أنت غير متصل بالإنترنت. يُرجى الاتصال بالإنترنت لاستخدام التطبيق.</string>
+    <string name="mobile_data">بيانات الجوال</string>
+    <string name="wi_fi_internet">إنترنت Wi-Fi</string>
+
+    <string name="users_count">٤٠٠,٠٠٠+</string>
+    <string name="users_count_description">عدد المستخدمين</string>
+
+    <string name="daily_visits_count">٢٥,٠٠٠+</string>
+    <string name="daily_visits_description">الزيارات اليومية</string>
+
+    <string name="students_count">٥٧,٧٠٣ شخص</string>
+    <string name="students_count_description">عدد الطلاب</string>
+
+    <string name="courses_count">٢٦ دورة</string>
+    <string name="courses_count_description">عدد الدورات</string>
+    <string name="social_media_accounts">حسابات التواصل الاجتماعي</string>
+    <string name="features">المميزات</string>
+    <string name="instagram">إنستغرام</string>
+    <string name="youtube">يوتيوب</string>
+    <string name="no_certificates">لا يوجد لديك شهادات حتى الآن.\nلم تنهِ أي دورة بعد.</string>
+
+
+</resources>

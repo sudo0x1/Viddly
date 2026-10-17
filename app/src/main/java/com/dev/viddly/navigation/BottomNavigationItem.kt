@@ -1,0 +1,10 @@
+package com.dev.viddly.navigation
+
+import androidx.compose.ui.graphics.painter.Painter
+
+data class BottomNavigationItem(
+    val route:String,
+    val name:String,
+    val selectedIcon: Painter,
+    val unSelectedIcon: Painter,
+)

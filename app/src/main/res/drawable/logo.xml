@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="220dp"
+    android:height="220dp"
+    android:viewportWidth="220"
+    android:viewportHeight="220">
+
+    <!-- Faux soft shadow (replaces unsupported <filter>) -->
+    <path
+        android:fillColor="#1F00134D"
+        android:pathData="M10,22 H168 A58,58 0 0 1 226,80 V190 A58,58 0 0 1 168,248 H10 Z"
+        android:fillAlpha="0" />
+    <path
+        android:fillColor="#1400134D"
+        android:pathData="M58,20 H162 A58,58 0 0 1 220,78 V172 A58,58 0 0 1 162,230 H58 A58,58 0 0 1 0,172 V78 A58,58 0 0 1 58,20 Z" />
+
+    <!-- Rounded square with gradient -->
+    <path android:pathData="M58,0 H162 A58,58 0 0 1 220,58 V162 A58,58 0 0 1 162,220 H58 A58,58 0 0 1 0,162 V58 A58,58 0 0 1 58,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="220"
+                android:endY="220"
+                android:type="linear">
+                <item android:color="#FFFFBD36" android:offset="0" />
+                <item android:color="#FFED9700" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Play triangle (shifted by -105,-165 from the original coordinates) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,56 Q82,49 89,53 L160,103 Q167,108 160,113 L89,163 Q82,168 82,160 Z" />
+</vector>
