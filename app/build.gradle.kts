@@ -64,4 +64,5 @@ dependencies {
     //system ui controller
     implementation(libs.accompanist.systemuicontroller)
 
+    implementation("io.coil-kt:coil-compose:2.6.0")
 }
